@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KidiCom Test</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            background-color: #1e1e1e;
+            color: #ffffff;
+            padding: 15px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        a.btn, label.btn {
+            display: block;
+            background-color: #0078d7;
+            color: white;
+            text-decoration: none;
+            padding: 16px;
+            border-radius: 8px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 16px;
+        }
+        a.btn:active, label.btn:active {
+            background-color: #005a9e;
+        }
+        input[type="file"] {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <a class="btn" href="intent:#Intent;action=android.settings.SETTINGS;end">1. Android Instellingen</a>
+
+    <a class="btn" href="intent:#Intent;action=android.settings.MANAGE_UNKNOWN_APP_SOURCES;end">2. Onbekende apps toestaan</a>
+
+    <a class="btn" href="intent:#Intent;action=android.settings.APPLICATION_SETTINGS;end">3. App-instellingen</a>
+
+    <a class="btn" href="intent:#Intent;action=android.settings.APPLICATION_DEVELOPMENT_SETTINGS;end">4. Ontwikkelaarsopties (ADB)</a>
+
+    <a class="btn" href="intent:#Intent;action=android.intent.action.GET_CONTENT;type=*/*;end">5. Bestandsbeheerder (Intent)</a>
+
+    <label class="btn">
+        6. Bestand kiezen (Upload-truc)
+        <input type="file">
+    </label>
+
+    <a class="btn" href="intent:#Intent;action=android.intent.action.SEND;type=text/plain;S.android.intent.extra.TEXT=test;end">7. Android Deel-menu</a>
+
+    <a class="btn" href="intent:#Intent;action=android.intent.action.VIEW;type=vnd.android.cursor.dir/contact;end">8. Volledige Contacten-app</a>
+
+</body>
+</html>
